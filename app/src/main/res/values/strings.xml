@@ -1,0 +1,138 @@
+<resources>
+    <string name="app_name">Kabin</string>
+    <string name="media_listener_label">Info Media Kabin</string>
+
+    <!-- Navigasi Rail -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_apps">Aplikasi</string>
+    <string name="nav_settings">Setelan</string>
+    <string name="dock_empty_slot">Pilih</string>
+
+    <!-- Jam & Cuaca -->
+    <string name="clock_long_press_hint">Tekan lama untuk gaya</string>
+    <string name="weather_loading">Memuat cuaca…</string>
+    <string name="weather_need_location">Aktifkan lokasi</string>
+    <string name="weather_offline">Cuaca luring</string>
+    <string name="weather_tap_refresh">Ketuk untuk perbarui cuaca</string>
+    <string name="weather_local_area">Lokasi sekitar</string>
+
+    <!-- Speedometer GPS -->
+    <string name="speed_unit_kmh">km/j</string>
+    <string name="speed_unit_mph">mph</string>
+    <string name="gps_status_active">GPS Aktif</string>
+    <string name="gps_status_searching">Mencari GPS…</string>
+    <string name="gps_status_no_permission">Izin Lokasi</string>
+    <string name="gps_status_disabled">GPS Nonaktif</string>
+    <string name="gps_metric_max">Maks</string>
+    <string name="gps_metric_trip">Jarak</string>
+    <string name="gps_reset_trip">Reset</string>
+    <string name="gps_enable_location_cta">Aktifkan Lokasi</string>
+
+    <!-- Now Playing / Media -->
+    <string name="media_section_title">Sedang Diputar</string>
+    <string name="media_idle_title">Siap Memutar Musik</string>
+    <string name="media_idle_subtitle">Ketuk putar atau buka aplikasi musik</string>
+    <string name="media_connect_info">Hubungkan Info Lagu</string>
+    <string name="media_open_player">Buka Pemutar</string>
+    <string name="media_prev_cd">Lagu sebelumnya</string>
+    <string name="media_play_cd">Putar musik</string>
+    <string name="media_pause_cd">Jeda musik</string>
+    <string name="media_next_cd">Lagu berikutnya</string>
+    <string name="media_album_art_cd">Sampul album</string>
+
+    <!-- Ubin Pintar CleanDash -->
+    <string name="tiles_section_title">Pintasan Cepat</string>
+    <string name="tiles_long_press_tip">Tekan lama untuk atur</string>
+    <string name="tile_not_installed">Belum terpasang • Ketuk untuk pilih</string>
+    <string name="tile_dimmed_short">Ketuk pilih</string>
+    <string name="tile_nav_default">Navigasi</string>
+    <string name="tile_music_default">Musik</string>
+    <string name="tile_radio_default">Radio</string>
+    <string name="tile_bluetooth_default">Bluetooth</string>
+    <string name="tile_carlink_default">CarPlay / AA</string>
+    <string name="tile_dsp_default">Equalizer</string>
+    <string name="tile_car_settings_default">Setelan Mobil</string>
+
+    <!-- Laci Aplikasi -->
+    <string name="drawer_title">Semua Aplikasi</string>
+    <string name="drawer_search_placeholder">Cari aplikasi…</string>
+    <string name="drawer_filter_all">Semua</string>
+    <string name="drawer_filter_favorites">Favorit</string>
+    <string name="drawer_empty_search">Aplikasi tidak ditemukan</string>
+    <string name="drawer_loading">Memuat aplikasi terpasang…</string>
+    <string name="drawer_action_launch">Buka Aplikasi</string>
+    <string name="drawer_action_pin_favorite">Sematkan ke Favorit</string>
+    <string name="drawer_action_unpin_favorite">Hapus dari Favorit</string>
+    <string name="drawer_action_assign_tile">Pasang ke Ubin Beranda</string>
+    <string name="drawer_action_assign_dock">Pasang ke Dock Samping</string>
+    <string name="drawer_action_app_info">Info Aplikasi</string>
+
+    <!-- Dialog & Bottom Sheet -->
+    <string name="sheet_clock_title">Gaya &amp; Tata Letak Kabin</string>
+    <string name="sheet_clock_subtitle">Terinspirasi CleanDash dengan Material Design 3</string>
+    <string name="sheet_pick_app_title">Pilih Aplikasi untuk %1$s</string>
+    <string name="sheet_reset_auto">Kembalikan ke Deteksi Otomatis</string>
+    <string name="sheet_reset_all_tiles">Reset Semua Ubin ke Otomatis</string>
+    <string name="sheet_clear_slot">Kosongkan Slot</string>
+    <string name="sheet_close">Tutup</string>
+
+    <!-- Gaya Tema -->
+    <string name="style_obsidian_halo">Obsidian Halo</string>
+    <string name="style_obsidian_halo_desc">Hitam pekat dengan aksen biru es lembut</string>
+    <string name="style_instrument_amber">Instrumen Amber</string>
+    <string name="style_instrument_amber_desc">Panel instrumen gelap beraksen amber hangat</string>
+    <string name="style_driver_rail">Driver Rail</string>
+    <string name="style_driver_rail_desc">Grafit minimalis dengan aksen perak sian</string>
+    <string name="style_tonal_cards">Kartu Tonal M3</string>
+    <string name="style_tonal_cards_desc">Ubin berwarna tonal M3 lembut per kategori</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan Kabin</string>
+    <string name="settings_subtitle">Konfigurasi head unit Topway TS10S</string>
+    <string name="settings_launcher_section">Launcher Utama</string>
+    <string name="settings_set_default_home">Jadikan Launcher Utama</string>
+    <string name="settings_set_default_home_desc">Pilih Kabin sebagai layar beranda bawaan Topway TS10S tanpa menghapus launcher lama</string>
+    <string name="settings_open_home_btn">Pilih Launcher</string>
+    <string name="settings_theme_section">Tampilan Material 3</string>
+    <string name="settings_dynamic_color">Warna Dinamis (Android 12+)</string>
+    <string name="settings_dynamic_color_desc">Ikuti palet warna sistem Material You secara otomatis</string>
+    <string name="settings_layout_section">Tata Letak &amp; Instrumen</string>
+    <string name="settings_dock_position">Posisi Driver Rail</string>
+    <string name="settings_dock_right">Kanan (RHD)</string>
+    <string name="settings_dock_left">Kiri (LHD)</string>
+    <string name="settings_clock_format">Format Jam</string>
+    <string name="settings_clock_24h">24 Jam</string>
+    <string name="settings_clock_12h">12 Jam</string>
+    <string name="settings_speed_unit">Satuan Kecepatan</string>
+    <string name="settings_keep_screen_on">Layar Tetap Menyala</string>
+    <string name="settings_keep_screen_on_desc">Cegah layar meredup saat berada di tampilan kokpit</string>
+    <string name="settings_display_scale">Skala Layar Head Unit</string>
+    <string name="settings_scale_auto">Auto TS10S</string>
+    <string name="settings_scale_compact">Tablet</string>
+    <string name="settings_scale_standard">Normal</string>
+    <string name="settings_scale_large">Besar</string>
+    <string name="settings_permissions_section">Izin &amp; Integrasi Sistem</string>
+    <string name="settings_location_title">Izin Lokasi GPS &amp; Cuaca</string>
+    <string name="settings_location_granted">Aktif — Speedometer &amp; cuaca lokal berjalan</string>
+    <string name="settings_location_denied">Belum aktif — Ketuk untuk mengizinkan lokasi</string>
+    <string name="settings_media_access_title">Akses Info Lagu (Now Playing)</string>
+    <string name="settings_media_access_granted">Terhubung — Menampilkan judul lagu &amp; sampul album</string>
+    <string name="settings_media_access_denied">Belum terhubung — Tombol kontrol tetap bekerja via Audio sistem</string>
+    <string name="settings_music_app_title">Pemutar Musik Bawaan</string>
+    <string name="settings_music_app_auto">Otomatis (Deteksi aplikasi musik)</string>
+    <string name="settings_reset_section">Atur Ulang Ubin</string>
+    <string name="settings_reset_tiles_desc">Kembalikan seluruh pintasan ubin beranda dan dock ke deteksi otomatis</string>
+    <string name="settings_granted_badge">Aktif</string>
+    <string name="settings_enable_btn">Aktifkan</string>
+    <string name="settings_change_btn">Ubah</string>
+
+    <!-- Snackbar & Pesan -->
+    <string name="snackbar_tile_updated">%1$s diperbarui ke %2$s</string>
+    <string name="snackbar_tile_reset">%1$s dikembalikan ke otomatis</string>
+    <string name="snackbar_all_tiles_reset">Seluruh ubin dikembalikan ke pengaturan otomatis</string>
+    <string name="snackbar_app_launch_failed">Tidak dapat membuka %1$s</string>
+    <string name="snackbar_favorite_added">%1$s ditambahkan ke Favorit</string>
+    <string name="snackbar_favorite_removed">%1$s dihapus dari Favorit</string>
+    <string name="snackbar_trip_reset">Statistik perjalanan diatur ulang</string>
+    <string name="snackbar_weather_refreshed">Memperbarui info cuaca lokal…</string>
+</resources>

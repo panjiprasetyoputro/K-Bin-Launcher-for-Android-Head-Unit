@@ -1,0 +1,6 @@
+{
+  "name": "Kabin",
+  "description": "Launcher minimalis Material Design 3 bergaya CleanDash untuk head unit Topway TS10S dengan dock setir kanan (RHD), speedometer GPS, kontrol media, dan cuaca lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
